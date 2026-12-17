@@ -84,9 +84,9 @@ export const UNIDADES: Record<UnidadeId, Unidade> = {
       },
       { dias: ["Saturday"], abre: "09:00", fecha: "13:00" },
     ],
-    // Site do Netlify renomeado para vrmultimarcaspatodeminas. PENDENTE: domínio próprio
+    // Site do Netlify renomeado para vrmultimarcaspatosdeminas. PENDENTE: domínio próprio
     // — quando apontar, troque aqui (canônica, sitemap e robots saem disto).
-    siteUrl: "https://vrmultimarcaspatodeminas.netlify.app",
+    siteUrl: "https://vrmultimarcaspatosdeminas.netlify.app",
   },
 };
 
