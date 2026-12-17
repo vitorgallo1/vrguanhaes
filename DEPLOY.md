@@ -7,7 +7,7 @@
 3. Em **Environment variables**, crie:
    - `PAINEL_SENHA` = a senha do painel
    - `PAINEL_SEGREDO` = uma sequência aleatória de 32+ caracteres
-4. Nome do site: `vrmultimarcaspatodeminas` (o endereço que está em `siteUrl`, em
+4. Nome do site: `vrmultimarcaspatosdeminas` (o endereço que está em `siteUrl`, em
    `src/config/unidade.ts`). Se renomear, troque lá também.
 5. Publique. Depois, em `/admin`, use "Trazer para o estoque" para carregar o catálogo.
 
