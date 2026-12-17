@@ -74,7 +74,8 @@ Mesma base das LPs de Biguaçu, João Pessoa, Tijucas e Taubaté (copiada de
 
 ## Pendências (marcadas `PENDENTE` no código)
 
-- Razão social, CNPJ, endereço, WhatsApp e horário de Patos de Minas em `src/config/unidade.ts`.
+- WhatsApp e horário de Patos de Minas em `src/config/unidade.ts`; confirmar que o endereço
+  do CNPJ (Av. Paranaíba, 451, loja 101) é o do showroom.
 - Domínio: trocar `siteUrl` em `src/config/unidade.ts`.
 - Fotos da JEF 170 (só a vermelha tem foto) e trocar links de rede (Shineray/SBM) pelos do
   fabricante quando o site da Shineray voltar.
