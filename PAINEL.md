@@ -1,6 +1,6 @@
 # Painel de estoque — /admin
 
-Abre em `/admin` do site (hoje `vrmultimarcasguanhaes.netlify.app/admin` — o site do Netlify ainda tem o nome antigo) e edita o estoque da loja de Patos de Minas.
+Abre em `vrmultimarcaspatodeminas.netlify.app/admin` e edita o estoque da loja de Patos de Minas.
 
 ## Primeiro acesso
 
