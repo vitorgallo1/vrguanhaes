@@ -22,7 +22,9 @@
 ## Antes de divulgar
 
 - [x] `PAINEL_SENHA` e `PAINEL_SEGREDO` criadas no Netlify (17/12).
-- [ ] Razão social, CNPJ, endereço, WhatsApp e horário em `src/config/unidade.ts`.
+- [x] CNPJ, razão social e endereço (Receita, 17/12).
+- [ ] Confirmar que o endereço do CNPJ é o do showroom.
+- [ ] WhatsApp e horário em `src/config/unidade.ts`.
 - [ ] Domínio da loja (`siteUrl`).
 - [ ] Escolher as 6 mais vendidas no painel.
 - [ ] Foto da fachada de Patos de Minas (a atual é da rede).

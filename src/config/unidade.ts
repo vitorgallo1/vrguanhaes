@@ -59,18 +59,19 @@ export const UNIDADES: Record<UnidadeId, Unidade> = {
     nomeCurto: "VR Patos de Minas",
     cidade: "Patos de Minas",
     uf: "MG",
-    // PENDENTE: razão social e CNPJ da loja.
-    razaoSocial: "",
-    cnpj: "",
-    // PENDENTE: endereço do showroom.
+    // CNPJ passado pelo cliente em 17/12; razão social e endereço são os da Receita
+    // Federal (consultado em 17/12, situação ativa).
+    razaoSocial: "Alves Teixeira Apoio Administrativo Ltda.",
+    cnpj: "65.492.542/0001-74",
+    // PENDENTE: confirmar com a loja que o endereço do CNPJ é o do showroom.
     endereco: {
-      rua: "",
-      bairro: "",
-      cep: "",
-      linha1: "Patos de Minas / MG",
-      linha2: "Endereço em breve",
-      curto: "Patos de Minas/MG",
-      busca: "Patos de Minas - MG",
+      rua: "Avenida Paranaíba, 451, loja 101",
+      bairro: "Centro",
+      cep: "38700-190",
+      linha1: "Avenida Paranaíba, 451, loja 101 — Centro",
+      linha2: "Patos de Minas / MG, 38700-190",
+      curto: "Av. Paranaíba, 451, loja 101, Centro, Patos de Minas/MG",
+      busca: "Avenida Paranaíba, 451, Centro, Patos de Minas - MG, 38700-190",
     },
     // PENDENTE: WhatsApp da loja (só dígitos, com 55 e DDD — ex.: 5534999999999).
     whatsapp: { e164: "", exibicao: "" },
